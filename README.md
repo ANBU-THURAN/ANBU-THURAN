@@ -56,12 +56,6 @@ My interests include distributed systems, semantic search, agentic AI, developer
 
 ---
 
-## Featured Projects
-
-### [Agent Eval Arena](https://github.com/ANBU-THURAN/agent-eval-arena)
-
-A platform for evaluating and comparing AI agents.
-
 ### [Portfolio](https://github.com/ANBU-THURAN/anbu-thuran.github.io)
 
 My personal portfolio and technical content website.
