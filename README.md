@@ -1,11 +1,14 @@
 ### Hey, I'm Anbu
 
-Software Engineer II at **SAG ARIS GmbH**. I build backend systems in Java and Spring Boot, and the AI that runs on them: RAG, semantic search, agents and MCP servers.
+Software Engineer II at **SAG ARIS GmbH**. I build backend systems in Java and Spring Boot, and some frontend with React and Typescript, and the AI that runs on them: Agents that work in production
 
-**My portfolio is a game.** Fix a production incident, cook projects out of skills, fight a giant bug, and make it to the roof.
-**[Play The Grand Tour →](https://anbu-thuran.github.io)** · in a hurry? Press **R** for the one-page résumé.
+**My portfolio**
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,elasticsearch,aws,docker,kubernetes,react,ts,astro&perline=10" />
+**[Play The Grand Tour →](https://anbu-thuran.github.io)** 
+
+In a hurry? Press **R** for the one-page résumé.
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,elasticsearch,aws,docker,kubernetes,react,ts,astro&perline=15" />
 
 ```text
 building  → production AI agents, document intelligence, developer tooling
