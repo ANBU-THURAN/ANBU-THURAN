@@ -2,11 +2,16 @@
 
 Software Engineer II at **SAG ARIS GmbH**. I build backend systems in Java and Spring Boot, and some frontend with React and Typescript, and the AI that runs on them: Agents that work in production
 
+---
+
 **My portfolio**
 
 **[Play The Grand Tour →](https://anbu-thuran.github.io)** 
 
 In a hurry? Press **R** for the one-page résumé.
+
+---
+**My Skills**
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,elasticsearch,aws,docker,kubernetes,react,ts,astro&perline=15" />
 
