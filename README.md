@@ -2,8 +2,8 @@
 
 Software Engineer II at **SAG ARIS GmbH**. I build backend systems in Java and Spring Boot, and the AI that runs on them: RAG, semantic search, agents and MCP servers.
 
-> **My portfolio is a game.** Fix a production incident, cook projects out of skills, fight a giant bug, and make it to the roof.
-> **[Play The Grand Tour →](https://anbu-thuran.github.io)** · in a hurry? Press **R** for the one-page résumé.
+**My portfolio is a game.** Fix a production incident, cook projects out of skills, fight a giant bug, and make it to the roof.
+**[Play The Grand Tour →](https://anbu-thuran.github.io)** · in a hurry? Press **R** for the one-page résumé.
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,elasticsearch,aws,docker,kubernetes,react,ts,astro&perline=10" />
 
