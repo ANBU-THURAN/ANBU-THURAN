@@ -1,6 +1,6 @@
 ### Hey, I'm Anbu
 
-Software Engineer II at **SAG ARIS GmbH**. I build backend systems in Java and Spring Boot, and some frontend with React and Typescript, and the AI that runs on them: Agents that work in production
+Software Engineer II. I build backend systems in Java and Spring Boot, and some frontend with React and TypeScript, and the AI that runs on them: agents that work in production.
 
 ---
 
